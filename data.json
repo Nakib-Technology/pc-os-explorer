@@ -1,244 +1,1195 @@
 {
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-25 04:32 UTC",
   "regions": [
-    { "id": "bd", "name": "Bangladesh", "flag": "🇧🇩", "code": "BDT", "symbol": "৳", "rate": 125.0, "mult": 1.10, "step": 500, "note": "Synced with Star Tech BD" },
-    { "id": "us", "name": "United States", "flag": "🇺🇸", "code": "USD", "symbol": "$", "rate": 1.0, "mult": 1.0, "step": 1, "note": "Pre-tax US retail" },
-    { "id": "in", "name": "India", "flag": "🇮🇳", "code": "INR", "symbol": "₹", "rate": 92.5, "mult": 1.18, "step": 100, "note": "Live FX + ~18% GST" },
-    { "id": "pk", "name": "Pakistan", "flag": "🇵🇰", "code": "PKR", "symbol": "Rs ", "rate": 276.5, "mult": 1.18, "step": 500, "note": "Live FX + ~18% tax" },
-    { "id": "eu", "name": "Europe (Eurozone)", "flag": "🇪🇺", "code": "EUR", "symbol": "€", "rate": 0.93, "mult": 1.20, "step": 5, "note": "Live FX + ~20% EU VAT" },
-    { "id": "uk", "name": "United Kingdom", "flag": "🇬🇧", "code": "GBP", "symbol": "£", "rate": 0.78, "mult": 1.20, "step": 5, "note": "Live FX + 20% UK VAT" },
-    { "id": "ca", "name": "Canada", "flag": "🇨🇦", "code": "CAD", "symbol": "C$", "rate": 1.44, "mult": 1.02, "step": 5, "note": "Live FX (pre-tax)" },
-    { "id": "au", "name": "Australia", "flag": "🇦🇺", "code": "AUD", "symbol": "A$", "rate": 1.54, "mult": 1.10, "step": 5, "note": "Live FX + 10% GST" },
-    { "id": "sg", "name": "Singapore", "flag": "🇸🇬", "code": "SGD", "symbol": "S$", "rate": 1.30, "mult": 1.09, "step": 5, "note": "Live FX + 9% GST" },
-    { "id": "my", "name": "Malaysia", "flag": "🇲🇾", "code": "MYR", "symbol": "RM ", "rate": 4.18, "mult": 1.08, "step": 10, "note": "Live FX + local retail" },
-    { "id": "ae", "name": "UAE", "flag": "🇦🇪", "code": "AED", "symbol": "AED ", "rate": 3.67, "mult": 1.05, "step": 10, "note": "Live FX + 5% VAT" },
-    { "id": "jp", "name": "Japan", "flag": "🇯🇵", "code": "JPY", "symbol": "¥", "rate": 161.5, "mult": 1.12, "step": 500, "note": "Live FX + 10% tax" }
+    {
+      "id": "bd",
+      "name": "Bangladesh",
+      "flag": "🇧🇩",
+      "code": "BDT",
+      "symbol": "৳",
+      "rate": 124.97,
+      "mult": 1.1,
+      "step": 500,
+      "note": "Synced with Star Tech BD"
+    },
+    {
+      "id": "us",
+      "name": "United States",
+      "flag": "🇺🇸",
+      "code": "USD",
+      "symbol": "$",
+      "rate": 1,
+      "mult": 1,
+      "step": 1,
+      "note": "Pre-tax US retail"
+    },
+    {
+      "id": "in",
+      "name": "India",
+      "flag": "🇮🇳",
+      "code": "INR",
+      "symbol": "₹",
+      "rate": 92.95,
+      "mult": 1.18,
+      "step": 100,
+      "note": "Live FX + ~18% GST"
+    },
+    {
+      "id": "pk",
+      "name": "Pakistan",
+      "flag": "🇵🇰",
+      "code": "PKR",
+      "symbol": "Rs ",
+      "rate": 276.54,
+      "mult": 1.18,
+      "step": 500,
+      "note": "Live FX + ~18% tax"
+    },
+    {
+      "id": "eu",
+      "name": "Europe (Eurozone)",
+      "flag": "🇪🇺",
+      "code": "EUR",
+      "symbol": "€",
+      "rate": 0.93,
+      "mult": 1.2,
+      "step": 5,
+      "note": "Live FX + ~20% EU VAT"
+    },
+    {
+      "id": "uk",
+      "name": "United Kingdom",
+      "flag": "🇬🇧",
+      "code": "GBP",
+      "symbol": "£",
+      "rate": 0.78,
+      "mult": 1.2,
+      "step": 5,
+      "note": "Live FX + 20% UK VAT"
+    },
+    {
+      "id": "ca",
+      "name": "Canada",
+      "flag": "🇨🇦",
+      "code": "CAD",
+      "symbol": "C$",
+      "rate": 1.43,
+      "mult": 1.02,
+      "step": 5,
+      "note": "Live FX (pre-tax)"
+    },
+    {
+      "id": "au",
+      "name": "Australia",
+      "flag": "🇦🇺",
+      "code": "AUD",
+      "symbol": "A$",
+      "rate": 1.53,
+      "mult": 1.1,
+      "step": 5,
+      "note": "Live FX + 10% GST"
+    },
+    {
+      "id": "sg",
+      "name": "Singapore",
+      "flag": "🇸🇬",
+      "code": "SGD",
+      "symbol": "S$",
+      "rate": 1.3,
+      "mult": 1.09,
+      "step": 5,
+      "note": "Live FX + 9% GST"
+    },
+    {
+      "id": "my",
+      "name": "Malaysia",
+      "flag": "🇲🇾",
+      "code": "MYR",
+      "symbol": "RM ",
+      "rate": 4.16,
+      "mult": 1.08,
+      "step": 10,
+      "note": "Live FX + local retail"
+    },
+    {
+      "id": "ae",
+      "name": "UAE",
+      "flag": "🇦🇪",
+      "code": "AED",
+      "symbol": "AED ",
+      "rate": 3.67,
+      "mult": 1.05,
+      "step": 10,
+      "note": "Live FX + 5% VAT"
+    },
+    {
+      "id": "jp",
+      "name": "Japan",
+      "flag": "🇯🇵",
+      "code": "JPY",
+      "symbol": "¥",
+      "rate": 161.93,
+      "mult": 1.12,
+      "step": 500,
+      "note": "Live FX + 10% tax"
+    }
   ],
-  "categories": ["CPU", "GPU", "Motherboard", "RAM", "Storage", "PSU", "Cooling", "Case"],
+  "categories": [
+    "CPU",
+    "GPU",
+    "Motherboard",
+    "RAM",
+    "Storage",
+    "PSU",
+    "Cooling",
+    "Case"
+  ],
   "categoryGuides": {
     "CPU": {
-      "emoji": "🧠", "title": "Processors (CPUs)",
+      "emoji": "🧠",
+      "title": "Processors (CPUs)",
       "how": "The CPU executes program instructions and drives gaming frame rates, app speed, and compiling.",
-      "check": ["Socket (AM4, AM5, LGA1700, LGA1851) must match motherboard", "Cores & Threads (6–8 for gaming; 12–16+ for rendering)", "Boost clock & L3 Cache (X3D chips excel at gaming)"],
+      "check": [
+        "Socket (AM4, AM5, LGA1700, LGA1851) must match motherboard",
+        "Cores & Threads (6–8 for gaming; 12–16+ for rendering)",
+        "Boost clock & L3 Cache (X3D chips excel at gaming)"
+      ],
       "tip": "AMD AM5 and Intel LGA1851 require DDR5 RAM, while AM4 and LGA1700 can use cheaper DDR4."
     },
     "GPU": {
-      "emoji": "🎮", "title": "Graphics Cards (GPUs)",
+      "emoji": "🎮",
+      "title": "Graphics Cards (GPUs)",
       "how": "The GPU renders 3D game worlds, accelerates video editing, and runs local AI models.",
-      "check": ["VRAM (8GB for 1080p, 12GB–16GB+ for 1440p/4K/AI)", "Board partners (ASUS, MSI, Gigabyte, Sapphire) differ in cooling & noise", "Total Board Power & PSU recommendation"],
+      "check": [
+        "VRAM (8GB for 1080p, 12GB–16GB+ for 1440p/4K/AI)",
+        "Board partners (ASUS, MSI, Gigabyte, Sapphire) differ in cooling & noise",
+        "Total Board Power & PSU recommendation"
+      ],
       "tip": "The GPU chip (e.g., RTX 5060 or RX 9060 XT) decides base speed; partner brands decide cooling and warranty."
     },
     "Motherboard": {
-      "emoji": "🔌", "title": "Motherboards",
+      "emoji": "🔌",
+      "title": "Motherboards",
       "how": "Connects CPU, RAM, GPU, SSDs, and USB/Wi-Fi ports while delivering stable power.",
-      "check": ["CPU Socket & Chipset (B650/B850 for AM5, B860/Z890 for LGA1851)", "Memory support (DDR4 vs DDR5)", "VRM heatsinks, M.2 slots, and built-in Wi-Fi"],
+      "check": [
+        "CPU Socket & Chipset (B650/B850 for AM5, B860/Z890 for LGA1851)",
+        "Memory support (DDR4 vs DDR5)",
+        "VRM heatsinks, M.2 slots, and built-in Wi-Fi"
+      ],
       "tip": "Micro-ATX (mATX) boards usually offer the best features for the price."
     },
     "RAM": {
-      "emoji": "⚡", "title": "Memory (RAM)",
+      "emoji": "⚡",
+      "title": "Memory (RAM)",
       "how": "High-speed temporary workspace for active apps, browser tabs, and game assets.",
-      "check": ["16GB minimum for modern gaming; 32GB sweet spot for multitasking", "DDR4 vs DDR5 compatibility", "Dual-channel kit (2 sticks) for full bandwidth"],
+      "check": [
+        "16GB minimum for modern gaming; 32GB sweet spot for multitasking",
+        "DDR4 vs DDR5 compatibility",
+        "Dual-channel kit (2 sticks) for full bandwidth"
+      ],
       "tip": "2026 Market Note: Global AI server DRAM demand pushed DDR5 and DDR4 prices sharply higher. 16GB kits help keep budget builds affordable."
     },
     "Storage": {
-      "emoji": "💾", "title": "NVMe SSD Storage",
+      "emoji": "💾",
+      "title": "NVMe SSD Storage",
       "how": "Stores your OS, games, and files permanently using ultra-fast flash memory.",
-      "check": ["PCIe Gen4 NVMe M.2 is ideal for price and speed", "1TB recommended so modern games fit comfortably", "DRAM cache & TBW endurance"],
+      "check": [
+        "PCIe Gen4 NVMe M.2 is ideal for price and speed",
+        "1TB recommended so modern games fit comfortably",
+        "DRAM cache & TBW endurance"
+      ],
       "tip": "2026 Market Note: NAND flash prices rose significantly in 2026. Compare value Gen4 drives vs flagship DRAM drives."
     },
     "PSU": {
-      "emoji": "🔋", "title": "Power Supplies (PSU)",
+      "emoji": "🔋",
+      "title": "Power Supplies (PSU)",
       "how": "Converts wall AC power to clean DC power and protects parts from surges.",
-      "check": ["Wattage headroom (at least 120W+ above estimated load)", "80+ Bronze (budget) or 80+ Gold (recommended)", "ATX 3.1 / PCIe 5.1 support for modern GPUs"],
+      "check": [
+        "Wattage headroom (at least 120W+ above estimated load)",
+        "80+ Bronze (budget) or 80+ Gold (recommended)",
+        "ATX 3.1 / PCIe 5.1 support for modern GPUs"
+      ],
       "tip": "Never buy a generic no-name PSU—always choose a reputable brand like Seasonic, Corsair, or MSI."
     },
     "Cooling": {
-      "emoji": "❄️", "title": "CPU Coolers",
+      "emoji": "❄️",
+      "title": "CPU Coolers",
       "how": "Draws heat away from the CPU so it maintains peak boost speeds quietly.",
-      "check": ["Rated TDP must exceed CPU max power draw", "Air Tower (durable) vs AIO Liquid (high TDP)", "Case height / radiator clearance"],
+      "check": [
+        "Rated TDP must exceed CPU max power draw",
+        "Air Tower (durable) vs AIO Liquid (high TDP)",
+        "Case height / radiator clearance"
+      ],
       "tip": "Dual-tower air coolers match many 240mm liquid coolers at half the price."
     },
     "Case": {
-      "emoji": "🖥️", "title": "PC Cases (Chassis)",
+      "emoji": "🖥️",
+      "title": "PC Cases (Chassis)",
       "how": "Houses all components, blocks dust, and directs cool airflow over your GPU and CPU.",
-      "check": ["Mesh front panel for strong airflow", "Pre-installed PWM/ARGB fans", "Motherboard size (ATX / mATX) & GPU length clearance"],
+      "check": [
+        "Mesh front panel for strong airflow",
+        "Pre-installed PWM/ARGB fans",
+        "Motherboard size (ATX / mATX) & GPU length clearance"
+      ],
       "tip": "Good airflow lowers GPU temperatures by 5–10°C compared to sealed glass fronts."
     }
   },
   "models": [
-    { "id": "cpu_r5_5500", "category": "CPU", "company": "AMD", "modelName": "Ryzen 5 5500", "tier": "Budget", "specs": "6C / 12T • Up to 4.2 GHz • 16MB L3", "socket": "AM4", "ramType": "DDR4", "wattage": 65, "bdt": 10500, "usd": 85 },
-    { "id": "cpu_r5_7600", "category": "CPU", "company": "AMD", "modelName": "Ryzen 5 7600", "tier": "Mid-Range", "specs": "6C / 12T • Up to 5.1 GHz • Radeon iGPU", "socket": "AM5", "ramType": "DDR5", "wattage": 65, "bdt": 17500, "usd": 175 },
-    { "id": "cpu_r7_7800x3d", "category": "CPU", "company": "AMD", "modelName": "Ryzen 7 7800X3D", "tier": "High-End", "specs": "8C / 16T • 96MB 3D V-Cache • Up to 5.0 GHz", "socket": "AM5", "ramType": "DDR5", "wattage": 120, "bdt": 44500, "usd": 360 },
-    { "id": "cpu_r7_9800x3d", "category": "CPU", "company": "AMD", "modelName": "Ryzen 7 9800X3D", "tier": "Flagship", "specs": "8C / 16T • Zen 5 + 3D V-Cache • Up to 5.2 GHz", "socket": "AM5", "ramType": "DDR5", "wattage": 120, "bdt": 59000, "usd": 479 },
-    { "id": "cpu_r9_9950x", "category": "CPU", "company": "AMD", "modelName": "Ryzen 9 9950X", "tier": "Flagship", "specs": "16C / 32T • Up to 5.7 GHz • Workstation Beast", "socket": "AM5", "ramType": "DDR5", "wattage": 170, "bdt": 78000, "usd": 620 },
-    { "id": "cpu_i3_12100f", "category": "CPU", "company": "Intel", "modelName": "Core i3-12100F", "tier": "Budget", "specs": "4C / 8T • Up to 4.3 GHz • DDR4/DDR5", "socket": "LGA1700", "ramType": null, "wattage": 60, "bdt": 9800, "usd": 82 },
-    { "id": "cpu_i5_14400f", "category": "CPU", "company": "Intel", "modelName": "Core i5-14400F", "tier": "Mid-Range", "specs": "10C (6P+4E) / 16T • Up to 4.7 GHz • DDR4/DDR5", "socket": "LGA1700", "ramType": null, "wattage": 110, "bdt": 15900, "usd": 145 },
-    { "id": "cpu_cu5_245k", "category": "CPU", "company": "Intel", "modelName": "Core Ultra 5 245K", "tier": "Mid-Range", "specs": "14C (6P+8E) • Arrow Lake • Up to 5.2 GHz", "socket": "LGA1851", "ramType": "DDR5", "wattage": 125, "bdt": 22300, "usd": 215 },
-    { "id": "cpu_cu7_265k", "category": "CPU", "company": "Intel", "modelName": "Core Ultra 7 265K", "tier": "High-End", "specs": "20C (8P+12E) • Arrow Lake • Up to 5.5 GHz", "socket": "LGA1851", "ramType": "DDR5", "wattage": 175, "bdt": 38500, "usd": 299 },
-    { "id": "cpu_cu9_285k", "category": "CPU", "company": "Intel", "modelName": "Core Ultra 9 285K", "tier": "Flagship", "specs": "24C (8P+16E) • Arrow Lake • Up to 5.7 GHz", "socket": "LGA1851", "ramType": "DDR5", "wattage": 210, "bdt": 72000, "usd": 589 },
-
-    { "id": "gpu_asus_5060", "category": "GPU", "company": "ASUS", "modelName": "Dual GeForce RTX 5060 OC 8GB", "tier": "Mid-Range", "specs": "NVIDIA Blackwell • 8GB GDDR7 • DLSS 4", "socket": null, "ramType": null, "wattage": 145, "bdt": 58500, "usd": 349 },
-    { "id": "gpu_asus_5070ti", "category": "GPU", "company": "ASUS", "modelName": "TUF Gaming RTX 5070 Ti OC 16GB", "tier": "High-End", "specs": "NVIDIA Blackwell • 16GB GDDR7 • Triple Fan", "socket": null, "ramType": null, "wattage": 300, "bdt": 149000, "usd": 849 },
-    { "id": "gpu_msi_5060", "category": "GPU", "company": "MSI", "modelName": "GeForce RTX 5060 Ventus 2X OC 8GB", "tier": "Mid-Range", "specs": "NVIDIA Blackwell • 8GB GDDR7 • Compact Dual Fan", "socket": null, "ramType": null, "wattage": 145, "bdt": 55000, "usd": 329 },
-    { "id": "gpu_msi_5070", "category": "GPU", "company": "MSI", "modelName": "GeForce RTX 5070 Shadow 2X OC 12GB", "tier": "High-End", "specs": "NVIDIA Blackwell • 12GB GDDR7 • 1440p Ultra", "socket": null, "ramType": null, "wattage": 250, "bdt": 90500, "usd": 599 },
-    { "id": "gpu_msi_5080", "category": "GPU", "company": "MSI", "modelName": "GeForce RTX 5080 Gaming Trio OC 16GB", "tier": "Flagship", "specs": "NVIDIA Blackwell • 16GB GDDR7 • 4K Ray Tracing", "socket": null, "ramType": null, "wattage": 360, "bdt": 195000, "usd": 1149 },
-    { "id": "gpu_giga_5060ti", "category": "GPU", "company": "Gigabyte", "modelName": "GeForce RTX 5060 Ti Eagle OC 16GB", "tier": "Mid-Range", "specs": "NVIDIA Blackwell • 16GB GDDR7 • Great for 1440p/AI", "socket": null, "ramType": null, "wattage": 180, "bdt": 79500, "usd": 469 },
-    { "id": "gpu_zotac_5090", "category": "GPU", "company": "Zotac", "modelName": "Gaming RTX 5090 Solid OC 32GB", "tier": "Flagship", "specs": "NVIDIA Blackwell • 32GB GDDR7 • Ultimate 4K/AI", "socket": null, "ramType": null, "wattage": 575, "bdt": 345000, "usd": 2199 },
-    { "id": "gpu_sap_6600", "category": "GPU", "company": "Sapphire", "modelName": "Pulse Radeon RX 6600 8GB", "tier": "Budget", "specs": "AMD RDNA 2 • 8GB GDDR6 • Entry 1080p Gaming", "socket": null, "ramType": null, "wattage": 132, "bdt": 26500, "usd": 199 },
-    { "id": "gpu_sap_9060xt", "category": "GPU", "company": "Sapphire", "modelName": "Pulse Radeon RX 9060 XT 16GB", "tier": "Mid-Range", "specs": "AMD RDNA 4 • 16GB GDDR6 • FSR 4 AI Upscaling", "socket": null, "ramType": null, "wattage": 160, "bdt": 66000, "usd": 389 },
-    { "id": "gpu_sap_9070xt", "category": "GPU", "company": "Sapphire", "modelName": "Pulse Radeon RX 9070 XT 16GB", "tier": "High-End", "specs": "AMD RDNA 4 • 16GB GDDR6 • 256-bit • 4K Ready", "socket": null, "ramType": null, "wattage": 304, "bdt": 108000, "usd": 649 },
-    { "id": "gpu_asrock_b580", "category": "GPU", "company": "ASRock", "modelName": "Intel Arc B580 Challenger 12GB", "tier": "Budget", "specs": "Intel Battlemage • 12GB GDDR6 • XeSS 2", "socket": null, "ramType": null, "wattage": 190, "bdt": 37500, "usd": 259 },
-
-    { "id": "mobo_asus_b550m", "category": "Motherboard", "company": "ASUS", "modelName": "PRIME B550M-A WiFi II", "tier": "Budget", "specs": "AM4 • Micro-ATX • Dual M.2 • Wi-Fi 6", "socket": "AM4", "ramType": "DDR4", "wattage": 0, "bdt": 14500, "usd": 119 },
-    { "id": "mobo_msi_b650m", "category": "Motherboard", "company": "MSI", "modelName": "PRO B650M-A WiFi", "tier": "Mid-Range", "specs": "AM5 • Micro-ATX • DDR5 • 2.5G LAN + Wi-Fi 6E", "socket": "AM5", "ramType": "DDR5", "wattage": 0, "bdt": 18500, "usd": 149 },
-    { "id": "mobo_giga_b850", "category": "Motherboard", "company": "Gigabyte", "modelName": "B850 AORUS Elite WiFi7", "tier": "High-End", "specs": "AM5 • ATX • PCIe 5.0 • Wi-Fi 7", "socket": "AM5", "ramType": "DDR5", "wattage": 0, "bdt": 29500, "usd": 229 },
-    { "id": "mobo_asrock_h610", "category": "Motherboard", "company": "ASRock", "modelName": "H610M-HVS/M.2 R2.0", "tier": "Budget", "specs": "LGA1700 • Micro-ATX • DDR4 • Entry Board", "socket": "LGA1700", "ramType": "DDR4", "wattage": 0, "bdt": 9200, "usd": 79 },
-    { "id": "mobo_msi_b760m", "category": "Motherboard", "company": "MSI", "modelName": "MAG B760M Mortar WiFi II", "tier": "Mid-Range", "specs": "LGA1700 • Micro-ATX • DDR5 • Heavy VRM", "socket": "LGA1700", "ramType": "DDR5", "wattage": 0, "bdt": 21500, "usd": 179 },
-    { "id": "mobo_asus_z890", "category": "Motherboard", "company": "ASUS", "modelName": "TUF Gaming Z890-Plus WiFi", "tier": "High-End", "specs": "LGA1851 • ATX • DDR5 • Thunderbolt 4 + Wi-Fi 7", "socket": "LGA1851", "ramType": "DDR5", "wattage": 0, "bdt": 39500, "usd": 299 },
-
-    { "id": "ram_corsair_16_d4", "category": "RAM", "company": "Corsair", "modelName": "Vengeance LPX 16GB (2x8GB) DDR4 3200", "tier": "Budget", "specs": "16GB Dual Channel • DDR4 • CL16", "socket": null, "ramType": "DDR4", "wattage": 8, "bdt": 15500, "usd": 115 },
-    { "id": "ram_team_32_d4", "category": "RAM", "company": "TeamGroup", "modelName": "T-Force Vulcan Z 32GB (2x16GB) DDR4 3600", "tier": "Mid-Range", "specs": "32GB Dual Channel • DDR4 • CL18", "socket": null, "ramType": "DDR4", "wattage": 10, "bdt": 31000, "usd": 220 },
-    { "id": "ram_kingston_16_d5", "category": "RAM", "company": "Kingston", "modelName": "Fury Beast 16GB DDR5 5600", "tier": "Budget", "specs": "16GB Module/Kit • DDR5 • EXPO / XMP", "socket": null, "ramType": "DDR5", "wattage": 10, "bdt": 32000, "usd": 270 },
-    { "id": "ram_gskill_32_d5", "category": "RAM", "company": "G.Skill", "modelName": "Trident Z5 Neo RGB 32GB (2x16GB) DDR5 6000", "tier": "Mid-Range", "specs": "32GB Dual Channel • DDR5 • CL30 AMD EXPO", "socket": null, "ramType": "DDR5", "wattage": 12, "bdt": 58500, "usd": 520 },
-    { "id": "ram_corsair_64_d5", "category": "RAM", "company": "Corsair", "modelName": "Dominator Titanium 64GB (2x32GB) DDR5 6000", "tier": "Flagship", "specs": "64GB Dual Channel • DDR5 • Creator/AI Kit", "socket": null, "ramType": "DDR5", "wattage": 15, "bdt": 118000, "usd": 990 },
-
-    { "id": "ssd_crucial_500", "category": "Storage", "company": "Crucial", "modelName": "P3 Plus 500GB PCIe 4.0 NVMe", "tier": "Budget", "specs": "500GB M.2 • Up to 4,700 MB/s Read", "socket": null, "ramType": null, "wattage": 5, "bdt": 12500, "usd": 90 },
-    { "id": "ssd_wd_1tb", "category": "Storage", "company": "Western Digital", "modelName": "WD Black SN850X 1TB NVMe", "tier": "Mid-Range", "specs": "1TB M.2 Gen4 • Gaming & Editing • 7,300 MB/s", "socket": null, "ramType": null, "wattage": 7, "bdt": 21500, "usd": 155 },
-    { "id": "ssd_kingston_1tb", "category": "Storage", "company": "Kingston", "modelName": "KC3000 1TB PCIe 4.0 NVMe", "tier": "Mid-Range", "specs": "1TB M.2 • DRAM Cache • Up to 7,000 MB/s", "socket": null, "ramType": null, "wattage": 6, "bdt": 29500, "usd": 195 },
-    { "id": "ssd_samsung_2tb", "category": "Storage", "company": "Samsung", "modelName": "990 PRO 2TB PCIe 4.0 NVMe", "tier": "Flagship", "specs": "2TB M.2 • DRAM Cache • Up to 7,450 MB/s", "socket": null, "ramType": null, "wattage": 8, "bdt": 48500, "usd": 340 },
-
-    { "id": "psu_cm_550", "category": "PSU", "company": "Cooler Master", "modelName": "MWE Bronze V2 550W 80+ Bronze", "tier": "Budget", "specs": "550W • Non-Modular • DC-to-DC", "socket": null, "ramType": null, "wattage": 550, "bdt": 5600, "usd": 49 },
-    { "id": "psu_msi_650", "category": "PSU", "company": "MSI", "modelName": "MAG A650BN 650W 80+ Bronze", "tier": "Budget", "specs": "650W • Reliable Tier-C Entry Gaming PSU", "socket": null, "ramType": null, "wattage": 650, "bdt": 7000, "usd": 59 },
-    { "id": "psu_corsair_750", "category": "PSU", "company": "Corsair", "modelName": "RM750e (2025) 750W 80+ Gold", "tier": "Mid-Range", "specs": "750W • Fully Modular • ATX 3.1 / PCIe 5.1", "socket": null, "ramType": null, "wattage": 750, "bdt": 12800, "usd": 99 },
-    { "id": "psu_seasonic_850", "category": "PSU", "company": "Seasonic", "modelName": "Focus GX-850 ATX 3.0 80+ Gold", "tier": "High-End", "specs": "850W • Fully Modular • 10-Yr Warranty", "socket": null, "ramType": null, "wattage": 850, "bdt": 18500, "usd": 149 },
-    { "id": "psu_corsair_1000", "category": "PSU", "company": "Corsair", "modelName": "RM1000x Shift 1000W 80+ Gold", "tier": "Flagship", "specs": "1000W • Side Modular Connectors • ATX 3.1", "socket": null, "ramType": null, "wattage": 1000, "bdt": 24500, "usd": 189 },
-
-    { "id": "cool_deep_ag400", "category": "Cooling", "company": "DeepCool", "modelName": "AG400 Single Tower Air Cooler", "tier": "Budget", "specs": "120mm PWM Fan • 4 Heatpipes • Up to 220W TDP", "socket": null, "ramType": null, "wattage": 220, "bdt": 2400, "usd": 22 },
-    { "id": "cool_therm_pa120", "category": "Cooling", "company": "Thermalright", "modelName": "Peerless Assassin 120 SE", "tier": "Mid-Range", "specs": "Dual Tower Air • 6 Heatpipes • Up to 265W TDP", "socket": null, "ramType": null, "wattage": 265, "bdt": 4900, "usd": 36 },
-    { "id": "cool_noctua_nhd15", "category": "Cooling", "company": "Noctua", "modelName": "NH-D15 G2 Chromax Dual Tower", "tier": "High-End", "specs": "Ultra-Quiet Flagship Air • Up to 300W TDP", "socket": null, "ramType": null, "wattage": 300, "bdt": 14500, "usd": 139 },
-    { "id": "cool_arctic_360", "category": "Cooling", "company": "Arctic", "modelName": "Liquid Freezer III 360 AIO", "tier": "Flagship", "specs": "360mm Liquid Radiator • VRM Fan • 350W+ TDP", "socket": null, "ramType": null, "wattage": 350, "bdt": 14800, "usd": 115 },
-
-    { "id": "case_montech_100", "category": "Case", "company": "Montech", "modelName": "Air 100 ARGB Micro-ATX", "tier": "Budget", "specs": "4x ARGB Fans Included • Fine Mesh Front", "socket": null, "ramType": null, "wattage": 0, "bdt": 5500, "usd": 59 },
-    { "id": "case_lianli_216", "category": "Case", "company": "Lian Li", "modelName": "LANCOOL 216 RGB ATX", "tier": "Mid-Range", "specs": "2x 160mm Front + 140mm Rear • Top Airflow", "socket": null, "ramType": null, "wattage": 0, "bdt": 11200, "usd": 99 },
-    { "id": "case_corsair_4000d", "category": "Case", "company": "Corsair", "modelName": "4000D Airflow Mid-Tower", "tier": "Mid-Range", "specs": "ATX • High-Airflow Steel Front • Clean Routing", "socket": null, "ramType": null, "wattage": 0, "bdt": 9800, "usd": 89 },
-    { "id": "case_nzxt_h9", "category": "Case", "company": "NZXT", "modelName": "H9 Flow Dual-Chamber ATX", "tier": "Flagship", "specs": "Panoramic Glass + Mesh • Supports 360mm Radiators", "socket": null, "ramType": null, "wattage": 0, "bdt": 18500, "usd": 159 }
+    {
+      "id": "cpu_r5_5500",
+      "category": "CPU",
+      "company": "AMD",
+      "modelName": "Ryzen 5 5500",
+      "tier": "Budget",
+      "specs": "6C / 12T • Up to 4.2 GHz • 16MB L3",
+      "socket": "AM4",
+      "ramType": "DDR4",
+      "wattage": 65,
+      "bdt": 10200,
+      "usd": 85,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "cpu_r5_7600",
+      "category": "CPU",
+      "company": "AMD",
+      "modelName": "Ryzen 5 7600",
+      "tier": "Mid-Range",
+      "specs": "6C / 12T • Up to 5.1 GHz • Radeon iGPU",
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "wattage": 65,
+      "bdt": 17500,
+      "usd": 175,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "cpu_r7_7800x3d",
+      "category": "CPU",
+      "company": "AMD",
+      "modelName": "Ryzen 7 7800X3D",
+      "tier": "High-End",
+      "specs": "8C / 16T • 96MB 3D V-Cache • Up to 5.0 GHz",
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "wattage": 120,
+      "bdt": 32100,
+      "usd": 360,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "cpu_r7_9800x3d",
+      "category": "CPU",
+      "company": "AMD",
+      "modelName": "Ryzen 7 9800X3D",
+      "tier": "Flagship",
+      "specs": "8C / 16T • Zen 5 + 3D V-Cache • Up to 5.2 GHz",
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "wattage": 120,
+      "bdt": 46000,
+      "usd": 479,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "cpu_r9_9950x",
+      "category": "CPU",
+      "company": "AMD",
+      "modelName": "Ryzen 9 9950X",
+      "tier": "Flagship",
+      "specs": "16C / 32T • Up to 5.7 GHz • Workstation Beast",
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "wattage": 170,
+      "bdt": 51500,
+      "usd": 620,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "cpu_i3_12100f",
+      "category": "CPU",
+      "company": "Intel",
+      "modelName": "Core i3-12100F",
+      "tier": "Budget",
+      "specs": "4C / 8T • Up to 4.3 GHz • DDR4/DDR5",
+      "socket": "LGA1700",
+      "ramType": null,
+      "wattage": 60,
+      "bdt": 13200,
+      "usd": 82,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "cpu_i5_14400f",
+      "category": "CPU",
+      "company": "Intel",
+      "modelName": "Core i5-14400F",
+      "tier": "Mid-Range",
+      "specs": "10C (6P+4E) / 16T • Up to 4.7 GHz • DDR4/DDR5",
+      "socket": "LGA1700",
+      "ramType": null,
+      "wattage": 110,
+      "bdt": 15899,
+      "usd": 145,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "cpu_cu5_245k",
+      "category": "CPU",
+      "company": "Intel",
+      "modelName": "Core Ultra 5 245K",
+      "tier": "Mid-Range",
+      "specs": "14C (6P+8E) • Arrow Lake • Up to 5.2 GHz",
+      "socket": "LGA1851",
+      "ramType": "DDR5",
+      "wattage": 125,
+      "bdt": 21200,
+      "usd": 215,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "cpu_cu7_265k",
+      "category": "CPU",
+      "company": "Intel",
+      "modelName": "Core Ultra 7 265K",
+      "tier": "High-End",
+      "specs": "20C (8P+12E) • Arrow Lake • Up to 5.5 GHz",
+      "socket": "LGA1851",
+      "ramType": "DDR5",
+      "wattage": 175,
+      "bdt": 32200,
+      "usd": 299,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "cpu_cu9_285k",
+      "category": "CPU",
+      "company": "Intel",
+      "modelName": "Core Ultra 9 285K",
+      "tier": "Flagship",
+      "specs": "24C (8P+16E) • Arrow Lake • Up to 5.7 GHz",
+      "socket": "LGA1851",
+      "ramType": "DDR5",
+      "wattage": 210,
+      "bdt": 62500,
+      "usd": 589,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "gpu_asus_5060",
+      "category": "GPU",
+      "company": "ASUS",
+      "modelName": "Dual GeForce RTX 5060 OC 8GB",
+      "tier": "Mid-Range",
+      "specs": "NVIDIA Blackwell • 8GB GDDR7 • DLSS 4",
+      "socket": null,
+      "ramType": null,
+      "wattage": 145,
+      "bdt": 72199,
+      "usd": 349,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "gpu_asus_5070ti",
+      "category": "GPU",
+      "company": "ASUS",
+      "modelName": "TUF Gaming RTX 5070 Ti OC 16GB",
+      "tier": "High-End",
+      "specs": "NVIDIA Blackwell • 16GB GDDR7 • Triple Fan",
+      "socket": null,
+      "ramType": null,
+      "wattage": 300,
+      "bdt": 197500,
+      "usd": 849,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "gpu_msi_5060",
+      "category": "GPU",
+      "company": "MSI",
+      "modelName": "GeForce RTX 5060 Ventus 2X OC 8GB",
+      "tier": "Mid-Range",
+      "specs": "NVIDIA Blackwell • 8GB GDDR7 • Compact Dual Fan",
+      "socket": null,
+      "ramType": null,
+      "wattage": 145,
+      "bdt": 87300,
+      "usd": 329,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "gpu_msi_5070",
+      "category": "GPU",
+      "company": "MSI",
+      "modelName": "GeForce RTX 5070 Shadow 2X OC 12GB",
+      "tier": "High-End",
+      "specs": "NVIDIA Blackwell • 12GB GDDR7 • 1440p Ultra",
+      "socket": null,
+      "ramType": null,
+      "wattage": 250,
+      "bdt": 90500,
+      "usd": 599
+    },
+    {
+      "id": "gpu_msi_5080",
+      "category": "GPU",
+      "company": "MSI",
+      "modelName": "GeForce RTX 5080 Gaming Trio OC 16GB",
+      "tier": "Flagship",
+      "specs": "NVIDIA Blackwell • 16GB GDDR7 • 4K Ray Tracing",
+      "socket": null,
+      "ramType": null,
+      "wattage": 360,
+      "bdt": 195000,
+      "usd": 1149
+    },
+    {
+      "id": "gpu_giga_5060ti",
+      "category": "GPU",
+      "company": "Gigabyte",
+      "modelName": "GeForce RTX 5060 Ti Eagle OC 16GB",
+      "tier": "Mid-Range",
+      "specs": "NVIDIA Blackwell • 16GB GDDR7 • Great for 1440p/AI",
+      "socket": null,
+      "ramType": null,
+      "wattage": 180,
+      "bdt": 79500,
+      "usd": 469
+    },
+    {
+      "id": "gpu_zotac_5090",
+      "category": "GPU",
+      "company": "Zotac",
+      "modelName": "Gaming RTX 5090 Solid OC 32GB",
+      "tier": "Flagship",
+      "specs": "NVIDIA Blackwell • 32GB GDDR7 • Ultimate 4K/AI",
+      "socket": null,
+      "ramType": null,
+      "wattage": 575,
+      "bdt": 345000,
+      "usd": 2199
+    },
+    {
+      "id": "gpu_sap_6600",
+      "category": "GPU",
+      "company": "Sapphire",
+      "modelName": "Pulse Radeon RX 6600 8GB",
+      "tier": "Budget",
+      "specs": "AMD RDNA 2 • 8GB GDDR6 • Entry 1080p Gaming",
+      "socket": null,
+      "ramType": null,
+      "wattage": 132,
+      "bdt": 26500,
+      "usd": 199
+    },
+    {
+      "id": "gpu_sap_9060xt",
+      "category": "GPU",
+      "company": "Sapphire",
+      "modelName": "Pulse Radeon RX 9060 XT 16GB",
+      "tier": "Mid-Range",
+      "specs": "AMD RDNA 4 • 16GB GDDR6 • FSR 4 AI Upscaling",
+      "socket": null,
+      "ramType": null,
+      "wattage": 160,
+      "bdt": 88900,
+      "usd": 389,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "gpu_sap_9070xt",
+      "category": "GPU",
+      "company": "Sapphire",
+      "modelName": "Pulse Radeon RX 9070 XT 16GB",
+      "tier": "High-End",
+      "specs": "AMD RDNA 4 • 16GB GDDR6 • 256-bit • 4K Ready",
+      "socket": null,
+      "ramType": null,
+      "wattage": 304,
+      "bdt": 135900,
+      "usd": 649,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "gpu_asrock_b580",
+      "category": "GPU",
+      "company": "ASRock",
+      "modelName": "Intel Arc B580 Challenger 12GB",
+      "tier": "Budget",
+      "specs": "Intel Battlemage • 12GB GDDR6 • XeSS 2",
+      "socket": null,
+      "ramType": null,
+      "wattage": 190,
+      "bdt": 37500,
+      "usd": 259
+    },
+    {
+      "id": "mobo_asus_b550m",
+      "category": "Motherboard",
+      "company": "ASUS",
+      "modelName": "PRIME B550M-A WiFi II",
+      "tier": "Budget",
+      "specs": "AM4 • Micro-ATX • Dual M.2 • Wi-Fi 6",
+      "socket": "AM4",
+      "ramType": "DDR4",
+      "wattage": 0,
+      "bdt": 15200,
+      "usd": 119,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "mobo_msi_b650m",
+      "category": "Motherboard",
+      "company": "MSI",
+      "modelName": "PRO B650M-A WiFi",
+      "tier": "Mid-Range",
+      "specs": "AM5 • Micro-ATX • DDR5 • 2.5G LAN + Wi-Fi 6E",
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "wattage": 0,
+      "bdt": 15399,
+      "usd": 149,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "mobo_giga_b850",
+      "category": "Motherboard",
+      "company": "Gigabyte",
+      "modelName": "B850 AORUS Elite WiFi7",
+      "tier": "High-End",
+      "specs": "AM5 • ATX • PCIe 5.0 • Wi-Fi 7",
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "wattage": 0,
+      "bdt": 33700,
+      "usd": 229,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "mobo_asrock_h610",
+      "category": "Motherboard",
+      "company": "ASRock",
+      "modelName": "H610M-HVS/M.2 R2.0",
+      "tier": "Budget",
+      "specs": "LGA1700 • Micro-ATX • DDR4 • Entry Board",
+      "socket": "LGA1700",
+      "ramType": "DDR4",
+      "wattage": 0,
+      "bdt": 9200,
+      "usd": 79
+    },
+    {
+      "id": "mobo_msi_b760m",
+      "category": "Motherboard",
+      "company": "MSI",
+      "modelName": "MAG B760M Mortar WiFi II",
+      "tier": "Mid-Range",
+      "specs": "LGA1700 • Micro-ATX • DDR5 • Heavy VRM",
+      "socket": "LGA1700",
+      "ramType": "DDR5",
+      "wattage": 0,
+      "bdt": 25500,
+      "usd": 179,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "mobo_asus_z890",
+      "category": "Motherboard",
+      "company": "ASUS",
+      "modelName": "TUF Gaming Z890-Plus WiFi",
+      "tier": "High-End",
+      "specs": "LGA1851 • ATX • DDR5 • Thunderbolt 4 + Wi-Fi 7",
+      "socket": "LGA1851",
+      "ramType": "DDR5",
+      "wattage": 0,
+      "bdt": 52000,
+      "usd": 299,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "ram_corsair_16_d4",
+      "category": "RAM",
+      "company": "Corsair",
+      "modelName": "Vengeance LPX 16GB (2x8GB) DDR4 3200",
+      "tier": "Budget",
+      "specs": "16GB Dual Channel • DDR4 • CL16",
+      "socket": null,
+      "ramType": "DDR4",
+      "wattage": 8,
+      "bdt": 15500,
+      "usd": 115
+    },
+    {
+      "id": "ram_team_32_d4",
+      "category": "RAM",
+      "company": "TeamGroup",
+      "modelName": "T-Force Vulcan Z 32GB (2x16GB) DDR4 3600",
+      "tier": "Mid-Range",
+      "specs": "32GB Dual Channel • DDR4 • CL18",
+      "socket": null,
+      "ramType": "DDR4",
+      "wattage": 10,
+      "bdt": 31000,
+      "usd": 220
+    },
+    {
+      "id": "ram_kingston_16_d5",
+      "category": "RAM",
+      "company": "Kingston",
+      "modelName": "Fury Beast 16GB DDR5 5600",
+      "tier": "Budget",
+      "specs": "16GB Module/Kit • DDR5 • EXPO / XMP",
+      "socket": null,
+      "ramType": "DDR5",
+      "wattage": 10,
+      "bdt": 32000,
+      "usd": 270
+    },
+    {
+      "id": "ram_gskill_32_d5",
+      "category": "RAM",
+      "company": "G.Skill",
+      "modelName": "Trident Z5 Neo RGB 32GB (2x16GB) DDR5 6000",
+      "tier": "Mid-Range",
+      "specs": "32GB Dual Channel • DDR5 • CL30 AMD EXPO",
+      "socket": null,
+      "ramType": "DDR5",
+      "wattage": 12,
+      "bdt": 58500,
+      "usd": 520
+    },
+    {
+      "id": "ram_corsair_64_d5",
+      "category": "RAM",
+      "company": "Corsair",
+      "modelName": "Dominator Titanium 64GB (2x32GB) DDR5 6000",
+      "tier": "Flagship",
+      "specs": "64GB Dual Channel • DDR5 • Creator/AI Kit",
+      "socket": null,
+      "ramType": "DDR5",
+      "wattage": 15,
+      "bdt": 118000,
+      "usd": 990
+    },
+    {
+      "id": "ssd_crucial_500",
+      "category": "Storage",
+      "company": "Crucial",
+      "modelName": "P3 Plus 500GB PCIe 4.0 NVMe",
+      "tier": "Budget",
+      "specs": "500GB M.2 • Up to 4,700 MB/s Read",
+      "socket": null,
+      "ramType": null,
+      "wattage": 5,
+      "bdt": 12500,
+      "usd": 90
+    },
+    {
+      "id": "ssd_wd_1tb",
+      "category": "Storage",
+      "company": "Western Digital",
+      "modelName": "WD Black SN850X 1TB NVMe",
+      "tier": "Mid-Range",
+      "specs": "1TB M.2 Gen4 • Gaming & Editing • 7,300 MB/s",
+      "socket": null,
+      "ramType": null,
+      "wattage": 7,
+      "bdt": 21500,
+      "usd": 155
+    },
+    {
+      "id": "ssd_kingston_1tb",
+      "category": "Storage",
+      "company": "Kingston",
+      "modelName": "KC3000 1TB PCIe 4.0 NVMe",
+      "tier": "Mid-Range",
+      "specs": "1TB M.2 • DRAM Cache • Up to 7,000 MB/s",
+      "socket": null,
+      "ramType": null,
+      "wattage": 6,
+      "bdt": 29499,
+      "usd": 195,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "ssd_samsung_2tb",
+      "category": "Storage",
+      "company": "Samsung",
+      "modelName": "990 PRO 2TB PCIe 4.0 NVMe",
+      "tier": "Flagship",
+      "specs": "2TB M.2 • DRAM Cache • Up to 7,450 MB/s",
+      "socket": null,
+      "ramType": null,
+      "wattage": 8,
+      "bdt": 48500,
+      "usd": 340
+    },
+    {
+      "id": "psu_cm_550",
+      "category": "PSU",
+      "company": "Cooler Master",
+      "modelName": "MWE Bronze V2 550W 80+ Bronze",
+      "tier": "Budget",
+      "specs": "550W • Non-Modular • DC-to-DC",
+      "socket": null,
+      "ramType": null,
+      "wattage": 550,
+      "bdt": 5600,
+      "usd": 49
+    },
+    {
+      "id": "psu_msi_650",
+      "category": "PSU",
+      "company": "MSI",
+      "modelName": "MAG A650BN 650W 80+ Bronze",
+      "tier": "Budget",
+      "specs": "650W • Reliable Tier-C Entry Gaming PSU",
+      "socket": null,
+      "ramType": null,
+      "wattage": 650,
+      "bdt": 6999,
+      "usd": 59,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "psu_corsair_750",
+      "category": "PSU",
+      "company": "Corsair",
+      "modelName": "RM750e (2025) 750W 80+ Gold",
+      "tier": "Mid-Range",
+      "specs": "750W • Fully Modular • ATX 3.1 / PCIe 5.1",
+      "socket": null,
+      "ramType": null,
+      "wattage": 750,
+      "bdt": 12800,
+      "usd": 99
+    },
+    {
+      "id": "psu_seasonic_850",
+      "category": "PSU",
+      "company": "Seasonic",
+      "modelName": "Focus GX-850 ATX 3.0 80+ Gold",
+      "tier": "High-End",
+      "specs": "850W • Fully Modular • 10-Yr Warranty",
+      "socket": null,
+      "ramType": null,
+      "wattage": 850,
+      "bdt": 18500,
+      "usd": 149
+    },
+    {
+      "id": "psu_corsair_1000",
+      "category": "PSU",
+      "company": "Corsair",
+      "modelName": "RM1000x Shift 1000W 80+ Gold",
+      "tier": "Flagship",
+      "specs": "1000W • Side Modular Connectors • ATX 3.1",
+      "socket": null,
+      "ramType": null,
+      "wattage": 1000,
+      "bdt": 19499,
+      "usd": 189,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "cool_deep_ag400",
+      "category": "Cooling",
+      "company": "DeepCool",
+      "modelName": "AG400 Single Tower Air Cooler",
+      "tier": "Budget",
+      "specs": "120mm PWM Fan • 4 Heatpipes • Up to 220W TDP",
+      "socket": null,
+      "ramType": null,
+      "wattage": 220,
+      "bdt": 2450,
+      "usd": 22,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "cool_therm_pa120",
+      "category": "Cooling",
+      "company": "Thermalright",
+      "modelName": "Peerless Assassin 120 SE",
+      "tier": "Mid-Range",
+      "specs": "Dual Tower Air • 6 Heatpipes • Up to 265W TDP",
+      "socket": null,
+      "ramType": null,
+      "wattage": 265,
+      "bdt": 4900,
+      "usd": 36
+    },
+    {
+      "id": "cool_noctua_nhd15",
+      "category": "Cooling",
+      "company": "Noctua",
+      "modelName": "NH-D15 G2 Chromax Dual Tower",
+      "tier": "High-End",
+      "specs": "Ultra-Quiet Flagship Air • Up to 300W TDP",
+      "socket": null,
+      "ramType": null,
+      "wattage": 300,
+      "bdt": 14500,
+      "usd": 139
+    },
+    {
+      "id": "cool_arctic_360",
+      "category": "Cooling",
+      "company": "Arctic",
+      "modelName": "Liquid Freezer III 360 AIO",
+      "tier": "Flagship",
+      "specs": "360mm Liquid Radiator • VRM Fan • 350W+ TDP",
+      "socket": null,
+      "ramType": null,
+      "wattage": 350,
+      "bdt": 13790,
+      "usd": 115,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "case_montech_100",
+      "category": "Case",
+      "company": "Montech",
+      "modelName": "Air 100 ARGB Micro-ATX",
+      "tier": "Budget",
+      "specs": "4x ARGB Fans Included • Fine Mesh Front",
+      "socket": null,
+      "ramType": null,
+      "wattage": 0,
+      "bdt": 5500,
+      "usd": 59
+    },
+    {
+      "id": "case_lianli_216",
+      "category": "Case",
+      "company": "Lian Li",
+      "modelName": "LANCOOL 216 RGB ATX",
+      "tier": "Mid-Range",
+      "specs": "2x 160mm Front + 140mm Rear • Top Airflow",
+      "socket": null,
+      "ramType": null,
+      "wattage": 0,
+      "bdt": 11200,
+      "usd": 99
+    },
+    {
+      "id": "case_corsair_4000d",
+      "category": "Case",
+      "company": "Corsair",
+      "modelName": "4000D Airflow Mid-Tower",
+      "tier": "Mid-Range",
+      "specs": "ATX • High-Airflow Steel Front • Clean Routing",
+      "socket": null,
+      "ramType": null,
+      "wattage": 0,
+      "bdt": 8540,
+      "usd": 89,
+      "priceSourceBd": "Star Tech BD"
+    },
+    {
+      "id": "case_nzxt_h9",
+      "category": "Case",
+      "company": "NZXT",
+      "modelName": "H9 Flow Dual-Chamber ATX",
+      "tier": "Flagship",
+      "specs": "Panoramic Glass + Mesh • Supports 360mm Radiators",
+      "socket": null,
+      "ramType": null,
+      "wattage": 0,
+      "bdt": 18500,
+      "usd": 159
+    }
   ],
   "presets": {
-    "budget": { "CPU": "cpu_r5_5500", "GPU": "gpu_sap_6600", "Motherboard": "mobo_asus_b550m", "RAM": "ram_corsair_16_d4", "Storage": "ssd_crucial_500", "PSU": "psu_cm_550", "Cooling": "cool_deep_ag400", "Case": "case_montech_100" },
-    "mid": { "CPU": "cpu_r5_7600", "GPU": "gpu_msi_5060", "Motherboard": "mobo_msi_b650m", "RAM": "ram_gskill_32_d5", "Storage": "ssd_wd_1tb", "PSU": "psu_corsair_750", "Cooling": "cool_therm_pa120", "Case": "case_montech_100" },
-    "flagship": { "CPU": "cpu_r7_9800x3d", "GPU": "gpu_msi_5080", "Motherboard": "mobo_giga_b850", "RAM": "ram_corsair_64_d5", "Storage": "ssd_samsung_2tb", "PSU": "psu_corsair_1000", "Cooling": "cool_arctic_360", "Case": "case_nzxt_h9" }
+    "budget": {
+      "CPU": "cpu_r5_5500",
+      "GPU": "gpu_sap_6600",
+      "Motherboard": "mobo_asus_b550m",
+      "RAM": "ram_corsair_16_d4",
+      "Storage": "ssd_crucial_500",
+      "PSU": "psu_cm_550",
+      "Cooling": "cool_deep_ag400",
+      "Case": "case_montech_100"
+    },
+    "mid": {
+      "CPU": "cpu_r5_7600",
+      "GPU": "gpu_msi_5060",
+      "Motherboard": "mobo_msi_b650m",
+      "RAM": "ram_gskill_32_d5",
+      "Storage": "ssd_wd_1tb",
+      "PSU": "psu_corsair_750",
+      "Cooling": "cool_therm_pa120",
+      "Case": "case_montech_100"
+    },
+    "flagship": {
+      "CPU": "cpu_r7_9800x3d",
+      "GPU": "gpu_msi_5080",
+      "Motherboard": "mobo_giga_b850",
+      "RAM": "ram_corsair_64_d5",
+      "Storage": "ssd_samsung_2tb",
+      "PSU": "psu_corsair_1000",
+      "Cooling": "cool_arctic_360",
+      "Case": "case_nzxt_h9"
+    }
   },
   "operatingSystems": [
     {
-      "id": "windows11", "name": "Windows 11", "emoji": "🪟", "family": "Windows", "developer": "Microsoft",
+      "id": "windows11",
+      "name": "Windows 11",
+      "emoji": "🪟",
+      "family": "Windows",
+      "developer": "Microsoft",
       "cost": "Paid License (often pre-installed on laptops)",
       "previewImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/Windows_11.jpg",
       "summary": "The world's most popular desktop OS for gaming, office productivity, and general software compatibility.",
       "bestFor": "PC Gaming, Microsoft Office, Adobe Creative Cloud, everyday desktop use.",
       "minReq": "64-bit CPU (1 GHz+, 2+ cores), 4GB RAM (16GB recommended), 64GB Storage, TPM 2.0.",
-      "pros": ["Largest library of PC games and Windows apps", "Best hardware/driver support", "DirectX 12 & Xbox ecosystem integration"],
-      "cons": ["Uses more RAM/background resources", "Includes ads/telemetry unless tweaked", "Strict TPM 2.0 hardware requirement"]
+      "pros": [
+        "Largest library of PC games and Windows apps",
+        "Best hardware/driver support",
+        "DirectX 12 & Xbox ecosystem integration"
+      ],
+      "cons": [
+        "Uses more RAM/background resources",
+        "Includes ads/telemetry unless tweaked",
+        "Strict TPM 2.0 hardware requirement"
+      ]
     },
     {
-      "id": "macos", "name": "macOS", "emoji": "🍎", "family": "macOS", "developer": "Apple",
+      "id": "macos",
+      "name": "macOS",
+      "emoji": "🍎",
+      "family": "macOS",
+      "developer": "Apple",
       "cost": "Free (Exclusive to Apple Mac hardware)",
       "previewImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/MacOS_Monterey.png",
       "summary": "A sleek, Unix-based operating system designed specifically for Apple Silicon (M-series) Macs.",
       "bestFor": "Video/audio editing, iOS/macOS app development, students, battery efficiency.",
       "minReq": "Apple Mac computer (MacBook Air/Pro, Mac mini, iMac).",
-      "pros": ["Incredible battery life & performance on M-series chips", "Seamless continuity with iPhone/iPad", "Polished UI and strong Unix terminal"],
-      "cons": ["Cannot officially install on custom PCs", "Limited AAA gaming library", "Apple hardware upgrades are expensive"]
+      "pros": [
+        "Incredible battery life & performance on M-series chips",
+        "Seamless continuity with iPhone/iPad",
+        "Polished UI and strong Unix terminal"
+      ],
+      "cons": [
+        "Cannot officially install on custom PCs",
+        "Limited AAA gaming library",
+        "Apple hardware upgrades are expensive"
+      ]
     },
     {
-      "id": "ubuntu", "name": "Ubuntu Linux", "emoji": "🟠", "family": "Linux", "developer": "Canonical",
+      "id": "ubuntu",
+      "name": "Ubuntu Linux",
+      "emoji": "🟠",
+      "family": "Linux",
+      "developer": "Canonical",
       "cost": "100% Free & Open Source",
       "previewImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Ubuntu_16.04_Desktop_screenshot.png",
       "summary": "One of the most beginner-friendly and widely supported Linux distributions in the world.",
       "bestFor": "Beginners to Linux, software developers, cloud servers, revitalizing older PCs.",
       "minReq": "2 GHz dual-core CPU, 4GB RAM, 25GB storage.",
-      "pros": ["Huge community & online tutorials", "Free, secure, and no forced reboots", "Standard choice for web/AI development"],
-      "cons": ["Some proprietary apps (Photoshop, MS Office desktop) aren't native", "Uses Snap packages by default"]
+      "pros": [
+        "Huge community & online tutorials",
+        "Free, secure, and no forced reboots",
+        "Standard choice for web/AI development"
+      ],
+      "cons": [
+        "Some proprietary apps (Photoshop, MS Office desktop) aren't native",
+        "Uses Snap packages by default"
+      ]
     },
     {
-      "id": "mint", "name": "Linux Mint", "emoji": "🌿", "family": "Linux", "developer": "Linux Mint Team",
+      "id": "mint",
+      "name": "Linux Mint",
+      "emoji": "🌿",
+      "family": "Linux",
+      "developer": "Linux Mint Team",
       "cost": "100% Free & Open Source",
       "previewImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Linux_Mint_Cinnamon_22.3.png",
       "summary": "A fast, classic desktop Linux distribution designed to feel immediately familiar to Windows users.",
       "bestFor": "First-time Linux switchers, older laptops, distraction-free daily computing.",
       "minReq": "2GB RAM (4GB recommended), 20GB storage.",
-      "pros": ["Familiar Start-menu style Cinnamon desktop", "Very lightweight and stable", "No Snap bloat out of the box"],
-      "cons": ["Older kernel/packages than bleeding-edge distros", "Less suited for brand-new hardware without HWE kernel"]
+      "pros": [
+        "Familiar Start-menu style Cinnamon desktop",
+        "Very lightweight and stable",
+        "No Snap bloat out of the box"
+      ],
+      "cons": [
+        "Older kernel/packages than bleeding-edge distros",
+        "Less suited for brand-new hardware without HWE kernel"
+      ]
     },
     {
-      "id": "fedora", "name": "Fedora Workstation", "emoji": "🔵", "family": "Linux", "developer": "Fedora Project (Red Hat)",
+      "id": "fedora",
+      "name": "Fedora Workstation",
+      "emoji": "🔵",
+      "family": "Linux",
+      "developer": "Fedora Project (Red Hat)",
       "cost": "100% Free & Open Source",
       "previewImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Fedora_Workstation_39_Desktop_English.png",
       "summary": "A polished, modern Linux distro featuring up-to-date software while remaining remarkably stable.",
       "bestFor": "Developers, modern laptops, users wanting the latest GNOME desktop.",
       "minReq": "2 GHz dual-core CPU, 4GB RAM, 20GB storage.",
-      "pros": ["Fresh Linux kernels and drivers", "Clean, stock GNOME experience", "Strong security defaults (SELinux)"],
-      "cons": ["Major version upgrades every 6 months", "Requires RPM Fusion for some proprietary codecs/NVIDIA drivers"]
+      "pros": [
+        "Fresh Linux kernels and drivers",
+        "Clean, stock GNOME experience",
+        "Strong security defaults (SELinux)"
+      ],
+      "cons": [
+        "Major version upgrades every 6 months",
+        "Requires RPM Fusion for some proprietary codecs/NVIDIA drivers"
+      ]
     },
     {
-      "id": "arch", "name": "Arch Linux", "emoji": "🏔️", "family": "Linux", "developer": "Arch Community",
+      "id": "arch",
+      "name": "Arch Linux",
+      "emoji": "🏔️",
+      "family": "Linux",
+      "developer": "Arch Community",
       "cost": "100% Free & Open Source",
       "previewImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Arch_Linux_with_KDE.png",
       "summary": "A minimalist, DIY 'rolling release' Linux distro where you build your system from the ground up.",
       "bestFor": "Advanced users, learners who want to master how Linux works internally.",
       "minReq": "x86_64 CPU, 512MB–2GB RAM, 2GB+ storage.",
-      "pros": ["Incredible Arch Wiki documentation", "Access to AUR (virtually every Linux app)", "Always up-to-date without reinstalls"],
-      "cons": ["Steep learning curve (terminal setup)", "Frequent updates can occasionally need manual fixes"]
+      "pros": [
+        "Incredible Arch Wiki documentation",
+        "Access to AUR (virtually every Linux app)",
+        "Always up-to-date without reinstalls"
+      ],
+      "cons": [
+        "Steep learning curve (terminal setup)",
+        "Frequent updates can occasionally need manual fixes"
+      ]
     },
     {
-      "id": "kali", "name": "Kali Linux", "emoji": "🐉", "family": "Linux", "developer": "Offensive Security",
+      "id": "kali",
+      "name": "Kali Linux",
+      "emoji": "🐉",
+      "family": "Linux",
+      "developer": "Offensive Security",
       "cost": "100% Free & Open Source",
       "previewImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Kali_Linux_Desktop.png",
       "summary": "A specialized Debian-based Linux OS packed with 600+ cybersecurity and penetration testing tools.",
       "bestFor": "Ethical hackers, cybersecurity students, digital forensics.",
       "minReq": "2GB RAM, 20GB storage (often run in a Virtual Machine).",
-      "pros": ["Pre-loaded with Nmap, Wireshark, Metasploit, Burp Suite", "Great live USB & VM support"],
-      "cons": ["NOT recommended as an everyday desktop OS", "Overkill for normal browsing or gaming"]
+      "pros": [
+        "Pre-loaded with Nmap, Wireshark, Metasploit, Burp Suite",
+        "Great live USB & VM support"
+      ],
+      "cons": [
+        "NOT recommended as an everyday desktop OS",
+        "Overkill for normal browsing or gaming"
+      ]
     },
     {
-      "id": "steamos", "name": "SteamOS", "emoji": "🎮", "family": "Linux", "developer": "Valve",
+      "id": "steamos",
+      "name": "SteamOS",
+      "emoji": "🎮",
+      "family": "Linux",
+      "developer": "Valve",
       "cost": "Free (Built for Steam Deck & handhelds)",
       "previewImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Steamos_desktop.png",
       "summary": "An Arch-based gaming OS featuring Steam Big Picture & Proton to run Windows games on Linux.",
       "bestFor": "Handheld gaming PCs and living-room console-like setups.",
       "minReq": "AMD APU handhelds or compatible gaming hardware.",
-      "pros": ["Console-like controller UI", "Runs thousands of Windows games via Proton", "Suspend/resume game feature"],
-      "cons": ["Some anti-cheat multiplayer games block Linux", "Designed mainly for AMD graphics"]
+      "pros": [
+        "Console-like controller UI",
+        "Runs thousands of Windows games via Proton",
+        "Suspend/resume game feature"
+      ],
+      "cons": [
+        "Some anti-cheat multiplayer games block Linux",
+        "Designed mainly for AMD graphics"
+      ]
     },
     {
-      "id": "chromeos", "name": "ChromeOS / Flex", "emoji": "🌐", "family": "Other", "developer": "Google",
+      "id": "chromeos",
+      "name": "ChromeOS / Flex",
+      "emoji": "🌐",
+      "family": "Other",
+      "developer": "Google",
       "cost": "Free (ChromeOS Flex installs on old PCs)",
       "previewImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/ChromiumOS-desk.png",
       "summary": "A lightweight, browser-centric OS built around Google Chrome, web apps, and cloud storage.",
       "bestFor": "Students, web browsing, Google Docs, reviving very old 4GB RAM laptops.",
       "minReq": "Intel/AMD 64-bit CPU, 4GB RAM, 16GB storage.",
-      "pros": ["Boots in seconds and updates silently", "Very secure and virus-resistant", "Runs great on low-end hardware"],
-      "cons": ["Needs internet for most tasks", "Cannot run standard Windows desktop apps or heavy PC games"]
+      "pros": [
+        "Boots in seconds and updates silently",
+        "Very secure and virus-resistant",
+        "Runs great on low-end hardware"
+      ],
+      "cons": [
+        "Needs internet for most tasks",
+        "Cannot run standard Windows desktop apps or heavy PC games"
+      ]
     },
     {
-      "id": "android", "name": "Android", "emoji": "🤖", "family": "Mobile/Other", "developer": "Google / OHA",
+      "id": "android",
+      "name": "Android",
+      "emoji": "🤖",
+      "family": "Mobile/Other",
+      "developer": "Google / OHA",
       "cost": "Free & Open Source (AOSP)",
       "previewImageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Android_15_Homescreen_Screenshot.png/960px-Android_15_Homescreen_Screenshot.png",
       "summary": "A Linux-kernel-based mobile OS powering over 3 billion smartphones, tablets, TVs, and smart devices.",
       "bestFor": "Smartphones, tablets, Android TV, mobile app development.",
       "minReq": "ARM or x86 mobile SoC, 2GB–16GB RAM.",
-      "pros": ["Massive Google Play app ecosystem", "Deep customization & sideloading support", "Runs on budget to flagship devices"],
-      "cons": ["OS update speed varies by manufacturer", "Fragmented hardware ecosystem"]
+      "pros": [
+        "Massive Google Play app ecosystem",
+        "Deep customization & sideloading support",
+        "Runs on budget to flagship devices"
+      ],
+      "cons": [
+        "OS update speed varies by manufacturer",
+        "Fragmented hardware ecosystem"
+      ]
     },
     {
-      "id": "freebsd", "name": "FreeBSD", "emoji": "😈", "family": "Other", "developer": "The FreeBSD Project",
+      "id": "freebsd",
+      "name": "FreeBSD",
+      "emoji": "😈",
+      "family": "Other",
+      "developer": "The FreeBSD Project",
       "cost": "100% Free (BSD License)",
       "previewImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/KDE_Plasma_5.23_on_FreeBSD_13.0_screenshot.png",
       "summary": "A rock-solid Unix-like OS (NOT Linux) famous for networking, ZFS storage servers, and powering PlayStation & Netflix servers.",
       "bestFor": "Storage servers (TrueNAS), firewalls (pfSense), networking engineers.",
       "minReq": "1GB RAM, 10GB storage.",
-      "pros": ["Legendary networking performance & ZFS filesystem", "Complete cohesive base OS + kernel", "Permissive BSD license"],
-      "cons": ["Smaller desktop app/driver support than Linux", "Fewer consumer gaming/laptop features"]
+      "pros": [
+        "Legendary networking performance & ZFS filesystem",
+        "Complete cohesive base OS + kernel",
+        "Permissive BSD license"
+      ],
+      "cons": [
+        "Smaller desktop app/driver support than Linux",
+        "Fewer consumer gaming/laptop features"
+      ]
     }
   ],
-  "metaPcsPrebuilts": []
+  "metaPcsPrebuilts": [
+    {
+      "title": "AIRCOOLEDRACER",
+      "priceUsd": 2199,
+      "url": "https://www.metapcs.com/products/aircooledracer"
+    },
+    {
+      "title": "STREETSLEEPER",
+      "priceUsd": 2399,
+      "url": "https://www.metapcs.com/products/streetsleeper"
+    },
+    {
+      "title": "LX2",
+      "priceUsd": 3399,
+      "url": "https://www.metapcs.com/products/lx2"
+    },
+    {
+      "title": "EARTHCORE",
+      "priceUsd": 1149,
+      "url": "https://www.metapcs.com/products/earthcore"
+    },
+    {
+      "title": "MARVHEEMAYER",
+      "priceUsd": 2199,
+      "url": "https://www.metapcs.com/products/marvheemayer"
+    }
+  ]
 }
