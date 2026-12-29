@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28 18:40 UTC",
+  "lastUpdated": "2026-12-29 01:07 UTC",
   "regions": [
     {
       "id": "bd",
@@ -7,7 +7,7 @@
       "flag": "🇧🇩",
       "code": "BDT",
       "symbol": "৳",
-      "rate": 125.19,
+      "rate": 125.41,
       "mult": 1.1,
       "step": 500,
       "note": "Synced with Star Tech BD"
@@ -29,7 +29,7 @@
       "flag": "🇮🇳",
       "code": "INR",
       "symbol": "₹",
-      "rate": 93,
+      "rate": 93.53,
       "mult": 1.18,
       "step": 100,
       "note": "Live FX + ~18% GST"
@@ -40,7 +40,7 @@
       "flag": "🇵🇰",
       "code": "PKR",
       "symbol": "Rs ",
-      "rate": 276.64,
+      "rate": 276.68,
       "mult": 1.18,
       "step": 500,
       "note": "Live FX + ~18% tax"
@@ -51,7 +51,7 @@
       "flag": "🇪🇺",
       "code": "EUR",
       "symbol": "€",
-      "rate": 0.93,
+      "rate": 0.94,
       "mult": 1.2,
       "step": 5,
       "note": "Live FX + ~20% EU VAT"
@@ -73,7 +73,7 @@
       "flag": "🇨🇦",
       "code": "CAD",
       "symbol": "C$",
-      "rate": 1.43,
+      "rate": 1.44,
       "mult": 1.02,
       "step": 5,
       "note": "Live FX (pre-tax)"
@@ -106,7 +106,7 @@
       "flag": "🇲🇾",
       "code": "MYR",
       "symbol": "RM ",
-      "rate": 4.16,
+      "rate": 4.17,
       "mult": 1.08,
       "step": 10,
       "note": "Live FX + local retail"
@@ -128,7 +128,7 @@
       "flag": "🇯🇵",
       "code": "JPY",
       "symbol": "¥",
-      "rate": 161.92,
+      "rate": 162.57,
       "mult": 1.12,
       "step": 500,
       "note": "Live FX + 10% tax"
