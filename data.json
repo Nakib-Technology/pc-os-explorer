@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30 06:53 UTC",
+  "lastUpdated": "2026-12-30 12:43 UTC",
   "regions": [
     {
       "id": "bd",
@@ -273,7 +273,7 @@
       "socket": "AM5",
       "ramType": "DDR5",
       "wattage": 120,
-      "bdt": 32100,
+      "bdt": 33500,
       "usd": 360,
       "priceSourceBd": "Star Tech BD"
     },
@@ -399,7 +399,7 @@
       "socket": null,
       "ramType": null,
       "wattage": 300,
-      "bdt": 197500,
+      "bdt": 230000,
       "usd": 849,
       "priceSourceBd": "Star Tech BD"
     },
