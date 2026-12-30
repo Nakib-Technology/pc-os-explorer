@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30 12:43 UTC",
+  "lastUpdated": "2026-12-30 23:22 UTC",
   "regions": [
     {
       "id": "bd",
@@ -453,8 +453,9 @@
       "socket": null,
       "ramType": null,
       "wattage": 180,
-      "bdt": 79500,
-      "usd": 469
+      "bdt": 130000,
+      "usd": 469,
+      "priceSourceBd": "Star Tech BD"
     },
     {
       "id": "gpu_zotac_5090",
