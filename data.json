@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31 18:37 UTC",
+  "lastUpdated": "2027-01-01 00:43 UTC",
   "regions": [
     {
       "id": "bd",
@@ -7,7 +7,7 @@
       "flag": "🇧🇩",
       "code": "BDT",
       "symbol": "৳",
-      "rate": 125.29,
+      "rate": 125.25,
       "mult": 1.1,
       "step": 500,
       "note": "Synced with Star Tech BD"
@@ -29,7 +29,7 @@
       "flag": "🇮🇳",
       "code": "INR",
       "symbol": "₹",
-      "rate": 93.77,
+      "rate": 93.63,
       "mult": 1.18,
       "step": 100,
       "note": "Live FX + ~18% GST"
@@ -40,7 +40,7 @@
       "flag": "🇵🇰",
       "code": "PKR",
       "symbol": "Rs ",
-      "rate": 276.47,
+      "rate": 276.21,
       "mult": 1.18,
       "step": 500,
       "note": "Live FX + ~18% tax"
@@ -51,7 +51,7 @@
       "flag": "🇪🇺",
       "code": "EUR",
       "symbol": "€",
-      "rate": 0.94,
+      "rate": 0.95,
       "mult": 1.2,
       "step": 5,
       "note": "Live FX + ~20% EU VAT"
@@ -106,7 +106,7 @@
       "flag": "🇲🇾",
       "code": "MYR",
       "symbol": "RM ",
-      "rate": 4.17,
+      "rate": 4.18,
       "mult": 1.08,
       "step": 10,
       "note": "Live FX + local retail"
@@ -128,7 +128,7 @@
       "flag": "🇯🇵",
       "code": "JPY",
       "symbol": "¥",
-      "rate": 162.46,
+      "rate": 162.74,
       "mult": 1.12,
       "step": 500,
       "note": "Live FX + 10% tax"
@@ -1168,6 +1168,11 @@
   ],
   "metaPcsPrebuilts": [
     {
+      "title": "MJOLNIR",
+      "priceUsd": 3299,
+      "url": "https://www.metapcs.com/products/mjolnir"
+    },
+    {
       "title": "SPO/GPU/AMD/9070GRE/BLACK",
       "priceUsd": 974,
       "url": "https://www.metapcs.com/products/spo-gpu-amd-9070gre-black"
@@ -1176,21 +1181,6 @@
       "title": "AIRCOOLEDRACER",
       "priceUsd": 2199,
       "url": "https://www.metapcs.com/products/aircooledracer"
-    },
-    {
-      "title": "STREETSLEEPER",
-      "priceUsd": 2399,
-      "url": "https://www.metapcs.com/products/streetsleeper"
-    },
-    {
-      "title": "LX2",
-      "priceUsd": 3399,
-      "url": "https://www.metapcs.com/products/lx2"
-    },
-    {
-      "title": "MARVHEEMAYER",
-      "priceUsd": 2199,
-      "url": "https://www.metapcs.com/products/marvheemayer"
     }
   ]
 }
