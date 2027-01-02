@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01 18:35 UTC",
+  "lastUpdated": "2027-01-02 00:39 UTC",
   "regions": [
     {
       "id": "bd",
@@ -29,7 +29,7 @@
       "flag": "🇮🇳",
       "code": "INR",
       "symbol": "₹",
-      "rate": 93.63,
+      "rate": 93.67,
       "mult": 1.18,
       "step": 100,
       "note": "Live FX + ~18% GST"
@@ -40,7 +40,7 @@
       "flag": "🇵🇰",
       "code": "PKR",
       "symbol": "Rs ",
-      "rate": 276.21,
+      "rate": 276.23,
       "mult": 1.18,
       "step": 500,
       "note": "Live FX + ~18% tax"
@@ -128,7 +128,7 @@
       "flag": "🇯🇵",
       "code": "JPY",
       "symbol": "¥",
-      "rate": 162.74,
+      "rate": 162.81,
       "mult": 1.12,
       "step": 500,
       "note": "Live FX + 10% tax"
