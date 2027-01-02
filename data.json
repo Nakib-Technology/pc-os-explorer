@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02 12:34 UTC",
+  "lastUpdated": "2027-01-02 18:31 UTC",
   "regions": [
     {
       "id": "bd",
@@ -842,7 +842,7 @@
       "socket": null,
       "ramType": null,
       "wattage": 350,
-      "bdt": 14500,
+      "bdt": 13790,
       "usd": 115,
       "priceSourceBd": "Star Tech BD"
     },
